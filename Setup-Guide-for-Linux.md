@@ -43,7 +43,7 @@ qmake6
 make -j6 all
 ```
 ---
-№№ 4. Run the application:
+## 4. Run the application:
 ```bash
 ./MatViz3D
 ````
