@@ -9,9 +9,9 @@
 Choose your operating system to set up the development environment:
 
 * **[[Setup Guide for Windows]]** 
-    * *Instructions for setting up Qt (Open Source) and MinGW/MSVC on Windows.*
+    * Instructions for setting up Qt (Open Source) and MinGW/MSVC on Windows.
 * **[[Setup Guide for Linux]]** 
-    * *Instructions for setting up Qt and GCC on Linux (Ubuntu/Debian).*
+    * Instructions for setting up Qt and GCC on Linux (Ubuntu/Debian).
 
 ---
 
@@ -20,6 +20,6 @@ Choose your operating system to set up the development environment:
 Before writing code, please read our workflow guide:
 
 * **[[Developer Guide]]**
-    * *How to clone the repository.*
-    * *Branching strategy (Git Flow).*
-    * *How to submit a Pull Request.*
+    * How to clone the repository.
+    * Branching strategy (Git Flow).
+    * How to submit a Pull Request.
