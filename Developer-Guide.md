@@ -1,5 +1,3 @@
-# Developer Guide
-
 This guide covers the general workflow for the MatViz3D project.
 
 ## Repository & Git Flow
