@@ -1,5 +1,3 @@
-# 🐧 Setup Guide for Linux
-
 Instructions for **Ubuntu/Debian** based distributions.
 
 ---
