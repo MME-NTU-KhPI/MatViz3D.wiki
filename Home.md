@@ -8,9 +8,9 @@
 
 Choose your operating system to set up the development environment:
 
-* **[[🪟 Setup Guide for Windows]]** 
+* **[[Setup Guide for Windows]]** 
     * *Instructions for setting up Qt (Open Source) and MinGW/MSVC on Windows.*
-* **[[🐧 Setup Guide for Linux]]** 
+* **[[Setup Guide for Linux]]** 
     * *Instructions for setting up Qt and GCC on Linux (Ubuntu/Debian).*
 
 ---
