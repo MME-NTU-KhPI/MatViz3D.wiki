@@ -17,18 +17,17 @@ Download and install [Git for Windows](https://git-scm.com/download/win).
 ## 2. Building the Project
 
 ### Option A: Via Qt Creator (Easiest)
-1.  Open **Qt Creator**.
-2.  Click **Open Project** and select `CMakeLists.txt` from the `MatViz3D` folder.
-3.  **Configure Project:** Select the `Desktop Qt 6.x.x MinGW 64-bit` kit.
-4.  Press **Ctrl+B** to build and **Ctrl+R** to run.
+1. Open **Qt Creator**.
+2. Click **Open Project** and select the `MatViz3D.pro` file from the `MatViz3D` folder.
+3. **Configure Project:** Select the `Desktop Qt 6.x.x MinGW 64-bit` kit (or your installed Qt kit).
+4. Press **Ctrl+B** to build and **Ctrl+R** to run.
 
 ### Option B: Via Command Line (PowerShell/CMD)
-Ensure `cmake` and `mingw32-make` are in your PATH (Qt installer usually handles this if checked).
+Ensure `qmake` and `mingw32-make` are in your PATH (Qt installer usually handles this if checked).
 
 ```powershell
 cd MatViz3D
-mkdir build
-cd build
-cmake -G "MinGW Makefiles" ..
-cmake --build .
+qmake MatViz3D.pro
+mingw32-make
 ```
+After building, run the executable from the release or debug folder inside MatViz3D.
