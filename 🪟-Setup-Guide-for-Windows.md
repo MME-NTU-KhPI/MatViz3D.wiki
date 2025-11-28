@@ -1,5 +1,3 @@
-# 🪟 Setup Guide for Windows 
-
 Follow these steps to build MatViz3D on Windows using Open Source Qt.
 
 ## 1. Prerequisites
