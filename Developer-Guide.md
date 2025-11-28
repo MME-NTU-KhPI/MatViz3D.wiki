@@ -43,5 +43,5 @@ We follow a strict branching strategy. Please adhere to these rules:
 
 5.  **Open a Pull Request (PR)**:
     * Go to GitHub.
-    * Create a PR targeting the **`develop`** branch.
+    * Create a PR targeting the **`development`** branch.
     * Request a **code review**.
