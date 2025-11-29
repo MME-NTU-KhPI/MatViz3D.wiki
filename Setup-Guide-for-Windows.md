@@ -13,8 +13,7 @@ Download and install [Git for Windows](https://git-scm.com/download/win).
     * Under the specific Qt version (e.g., **Qt 6.x.x**), check the following **Required Tools** based on the image:
         * **MinGW 11.2.0 64-bit** (Recommended Compiler).
         * **Qt Creator** (IDE) - usually selected by default under "Developer and Designer Tools".
-        * **Ninja 1.12.1** (or the latest checked version)
-        * **CMake 3.30.5** (or the latest checked version)
+        * **QMake 3.30.5** (or the latest checked version)
         * **CDB Debugger Support**
         * **Debugging Tools for Windows**
 
