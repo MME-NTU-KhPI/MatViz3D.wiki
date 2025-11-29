@@ -19,7 +19,7 @@ Download the source code and switch to the development branch.
 
 1.  Clone the repository:
     ```bash
-    git clone [https://github.com/MME-NTU-KhPI/MatViz3D.git](https://github.com/MME-NTU-KhPI/MatViz3D.git)
+    git clone https://github.com/MME-NTU-KhPI/MatViz3D.git
     ```
 2.  Navigate to the project directory:
     ```bash
